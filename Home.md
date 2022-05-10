@@ -1,3 +1,6 @@
+#Welcome to the kraud
+
+
 Thank you for being an early adopter of kraud, a fresh take on cloud computing.
 Kraud is built in stages, and more features become available as we progress.
 
