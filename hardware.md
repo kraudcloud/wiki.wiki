@@ -7,6 +7,6 @@ the physical node classes are as follows:
 
 | node class name     | typical cpu              | mem       | local NVME cache  | special features |
 |---------------------|--------------------------|-----------|--------------|------------------|
-| main                | ~32 core AMD EPYC        | 512GB ECC | KIOXIA CD6-R |         |
+| main                | ~32 core AMD EPYC        | 512GB ECC | extremely fast KIOXIA CD6-R |         |
 | nuc (intel nuc)     | quad core pentium silver | 8GB       |              | Intel SGX2 |
 | pi4 (rpi cm4)       | quad core A72            | 8GB       | 1TB ssd      |    |
