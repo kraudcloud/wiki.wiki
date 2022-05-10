@@ -5,8 +5,8 @@ Specific constraints, such as a host device, will reduce the set of available no
 
 the physical node classes are as follows:
 
-| node class name     | typical cpu              | mem       | local NVME   | special features |
+| node class name     | typical cpu              | mem       | local NVME cache  | special features |
 |---------------------|--------------------------|-----------|--------------|------------------|
 | main                | ~32 core AMD EPYC        | 512GB ECC | KIOXIA CD6-R |         |
-| nuc (intel nuc)     | quad core pentium silver | 8GB       | none         | Intel SGX2 |
+| nuc (intel nuc)     | quad core pentium silver | 8GB       |              | Intel SGX2 |
 | pi4 (rpi cm4)       | quad core A72            | 8GB       | 1TB ssd      |    |
