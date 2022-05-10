@@ -6,7 +6,7 @@ Kraud is built in stages, and more features become available as we progress.
 
 Would you like to know more about 
 
- - [Getting started using the kraud](quickstart)
+ - [What is the kraud](features)
  - [redundancy, stability, continuity. Is kraud production ready?](continuity)
 
 
