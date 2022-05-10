@@ -8,6 +8,8 @@ Would you like to know more about
  - [What is the kraud](what)
  - [Setting up a domain](quickstart-domain)
  - [redundancy, stability, continuity. Is kraud production ready?](continuity)
+ - [Available Hardware](hardware)
+
 
 
 
