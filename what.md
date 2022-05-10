@@ -38,7 +38,7 @@ The kraud is unapologetic European. We believe in confidentiality as a basic pri
 
 
 
-We work with [enclaive.io] as preffered partner for confidential compute applications, such as memory encrypted containers.
+We work with [enclaive.io](enclaive.io) as preffered partner for confidential compute applications, such as memory encrypted containers.
 
 
  
