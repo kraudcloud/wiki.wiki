@@ -6,10 +6,10 @@ Vertical integration of micro-vms and hardware enables us to deploy kubernetes c
 
 when launching a container in the kraud, you get
 
- - a secure virtual network (VPC) between your containers
- - automatic re-scheduling of containers on hardware failure
- - persistent storage on redundant ceph cluster
- - a free ingress load balancer with free TLS certificate
+ - built in network security with a secure virtual network (VPC) for your containers over wireguard (TM)
+ - Never worry about individual hardware with k8s automated deployment, scaling, and management for your containerized applications.
+ - Forget about backing up your volumes manually thanks to persistent volumnes on redundant cephfs clusters
+ - Ingress is handled for you with free load balancers and free TLS certificate
 
 
 During goldrush phase we're giving out free kubernetes clusters to willing test subjects.
