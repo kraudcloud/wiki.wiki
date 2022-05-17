@@ -8,7 +8,7 @@ when launching a container in the kraud, you get
 
  - built in network security with a secure virtual network (VPC) for your containers over wireguard (TM)
  - Never worry about individual hardware with k8s automated deployment, scaling, and management for your containerized applications.
- - Forget about backing up your volumes manually thanks to persistent volumnes on redundant cephfs clusters
+ - Forget about backing up your volumes manually thanks to persistent volumes on redundant cephfs clusters
  - Ingress is handled for you with free load balancers and free TLS certificate
 
 
