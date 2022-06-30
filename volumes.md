@@ -4,25 +4,27 @@ persistence is available as volumes,
 there are currently 3 types of volumes:
 
 
-#### 1. block storage
+#### 1. shared file system
 
-Block storage is network attached SSD from a ceph cluster. It has redundant and has reasonable performance.
-It is usually automatically formated and mounted as ext4 but can also be used as raw block device available in /dev/volumes/.
-Note that block storage cannot migrate between datacenter segments. It can only be used by pods within the same segments.
+File volumes behave like docker volumes and are fully managed for you including redundancy and backups. They can be accessed by multiple pods simultaneously and support concurrent read/writes to some degree. This is useful for configs and other shared data that doesn't have high performance requirements. Since the intent is to emulate docker volume behavior, this is the default choice if you don't know which volume type you need. 
+
+File volumes have infinite size and require no upfront commitment. Only storage in actual use will count towards your plans limit.
+
+#### 2. block storage
+
+Block storage is network attached SSD from a ceph cluster. It has redundant and has much better performance than file volumes.
+Usually it will be automatically formated and mounted as ext4 but can also be used as raw block device available in /dev/volumes/ by not specifying any volumeMounts.  Note that block storage cannot migrate between datacenter segments. It can only be used by pods within the same segments.
 
 block storage is pre-allocated and immediately counts towards your plans storage limit when allocated.
 It can be scaled up at any time by re-applying the object with a larger size. To reduce the size of a volume you must delete and recreate it.
 
-#### 2. shared file system
 
-File volumes can be accessed by multiple pods simultaneously. This is useful for configs or other shared data. File volumes are the slowest option.
-
-File volumes have infinite size and require no upfront commitment. Only storage in actual use will count towards your plans limit.
 
 #### 3. ephemeral nvme
 
-The fastest option is directly attached local nvme. There is no redundancy and all data will be lost on pod restart or migration.
+The fastest option is a pcie attached local nvme. There is no redundancy and all data will be lost on pod restart or migration.
 This is useful for caches which require very high write performance. 
+
 
 ## requesting a volume using k8s
 
@@ -77,7 +79,7 @@ spec:
   resources:
     requests:
       storage: 10Gi
-  storageClassName: nvme
+  storageClassName: ephemeral
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
