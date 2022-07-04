@@ -68,5 +68,4 @@ spec:
             name: echo
             port:
               number: 80
----
 ```
