@@ -41,7 +41,7 @@ spec:
     - ReadWriteOnce
   resources:
     requests:
-      storage: 300Gi
+      storage: 100G
   storageClassName: block
 ---
 apiVersion: v1
