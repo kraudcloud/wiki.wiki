@@ -4,8 +4,8 @@
 
 | resource name          | stage       | documentation  |
 |------------------------|-------------|----------------|
-| Image                  |  available  | [wiki/images](https://github.com/kraudcloud/wiki/wiki/images)  |
 | Pod                    |  available  | [wiki/pods](https://github.com/kraudcloud/wiki/wiki/pods)  |
+| Image                  |  available  | [wiki/images](https://github.com/kraudcloud/wiki/wiki/images)  |
 | Ingress                |  available  | [wiki/ingress](https://github.com/kraudcloud/wiki/wiki/ingress)  |
 | Service                |  available  |   |
 | PersistentVolumeClaim  |  available  |   [wiki/volumes](https://github.com/kraudcloud/wiki/wiki/volumes) |
