@@ -6,7 +6,7 @@ Kraud is built in stages, and more features become available as we progress.
 Would you like to know more about 
 
  - [What is the kraud](what)
- - [Setting up a domain](quickstart-domain)
+ - [example deployment with kubectl](quickstart)
  - [redundancy, stability, continuity. Is kraud production ready?](continuity)
  - [Available Hardware](hardware)
 
