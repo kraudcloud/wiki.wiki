@@ -4,6 +4,7 @@
 
 | resource name          | stage       | documentation  |
 |------------------------|-------------|----------------|
+| Image                  |  available  | [wiki/images](https://github.com/kraudcloud/wiki/wiki/images)  |
 | Pod                    |  available  | [wiki/pods](https://github.com/kraudcloud/wiki/wiki/pods)  |
 | Ingress                |  available  | [wiki/ingress](https://github.com/kraudcloud/wiki/wiki/ingress)  |
 | Service                |  available  |   |
