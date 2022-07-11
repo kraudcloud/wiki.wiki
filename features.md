@@ -1,5 +1,33 @@
+### do services and inter-pod networking work
 
-## kubernetes / kubectl
+yes, networking is feature complete. but expect bugs.
+
+### does helm work yet?
+
+sort of. with a very limited amount of charts since RBAC and app/v1 arent yet ready.
+this is actively worked on.
+
+### does portainer work yet?
+
+no. 
+
+### do sidecars work yet?
+
+sort of. we're not sure what sidecars actually make sense and need user feedback first.
+
+### does persistence work?
+
+yes, but only ReadWriteOnce is available so far
+
+### does ingress work?
+
+yes, but the domains need to be approved manually by kraud staff
+
+### can i use any container image?
+
+no, currently only public images from dockerhub work
+
+### kubernetes / kubectl objects
 
 
 | resource name          | stage       | documentation  |
