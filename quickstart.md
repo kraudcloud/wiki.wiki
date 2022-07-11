@@ -1,5 +1,68 @@
+this stack is life at https://echo.example.0x.pt/
 
-```yaml
+
+```
+---
+apiVersion: v1
+kind: Image
+metadata:
+  name: ubuntu
+spec:
+  ref: ubuntu
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: demo-rbd
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 100G
+  storageClassName: rbd
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ubuntu
+spec:
+  containers:
+  - name:  ubuntu
+    image: ubuntu
+    volumeMounts:
+    - mountPath: /data/
+      name: demo-rbd-vol
+  volumes:
+  - name: demo-rbd-vol
+    persistentVolumeClaim:
+      claimName: demo-rbd
+---
+apiVersion: v1
+kind: Image
+metadata:
+  name: busybox
+spec:
+  ref: busybox
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: busybox
+  annotations:
+    kraud.cloud/mem: 1G
+spec:
+  containers:
+  - name:  busybox
+    image: busybox
+---
+apiVersion: v1
+kind: Image
+metadata:
+  name: hashicorp-http-echo
+spec:
+  ref: hashicorp/http-echo
 ---
 apiVersion: v1
 kind: Pod
@@ -11,7 +74,7 @@ metadata:
 spec:
   containers:
   - name:   echo
-    image:  hashicorp/http-echo
+    image:  hashicorp-http-echo
     args: ["-text=\"hello from pod1\""]
 ---
 apiVersion: v1
@@ -24,7 +87,7 @@ metadata:
 spec:
   containers:
   - name:   echo
-    image:  hashicorp/http-echo
+    image:  hashicorp-http-echo
     args: ["-text=\"hello from pod2\""]
 ---
 apiVersion: v1
@@ -37,7 +100,7 @@ metadata:
 spec:
   containers:
   - name:   echo
-    image:  hashicorp/http-echo
+    image:  hashicorp-http-echo
     args: ["-text=\"hello from pod3\""]
 ---
 apiVersion: v1
@@ -48,11 +111,11 @@ spec:
   selector:
     app: echo
   ports:
-    - protocol:   tcp
+    - protocol:   TCP
       port:       80
       targetPort: 5678
 ---
-apiVersion: v1
+apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: echo
@@ -68,4 +131,6 @@ spec:
             name: echo
             port:
               number: 80
+---
+
 ```
