@@ -7,6 +7,7 @@ Would you like to know more about
 
  - [What is the kraud](what)
  - [example deployment with kubectl](quickstart)
+ - [available kubernetes features. Is kraud production ready?](features)
  - [redundancy, stability, continuity. Is kraud production ready?](continuity)
  - [Available Hardware](hardware)
 
