@@ -1,9 +1,12 @@
-this stack is life at https://echo.example.0x.pt/
 
 to deploy pods on the cluster, you will need to install kubectl from the official kubernetes tools
 https://kubernetes.io/docs/tasks/tools/
 
 An authentication package will be provided to you to access the control plane.
+
+Helm doesn't really work yet, so deployment will involve writing kubernetes objects manually, usually in yaml.
+
+for example this stack is life at https://echo.example.0x.pt/
 
 
 ```yaml
