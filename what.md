@@ -3,7 +3,7 @@
 we're offering managed kubernetes for insanely low prices, in Europe.
 this is possible by.. not actually using kubernetes.
 
-We just fake the api for your convenience. Your pods are completely isolated, because they're actually implemented as micro-vms with an AMD SEV hypervisor barrier on a HPC cluster.
+We just fake the api for your convenience. Your pods are completely isolated, because they're actually implemented as micro-vms with an AMD SEV hypervisor barrier on an HPC cluster.
  
 Your network is also entirely private using wireguard to protect against physical intrusion.
 
