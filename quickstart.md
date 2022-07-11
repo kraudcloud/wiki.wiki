@@ -1,7 +1,7 @@
 this stack is life at https://echo.example.0x.pt/
 
 
-```
+```yaml
 ---
 apiVersion: v1
 kind: Image
