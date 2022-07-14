@@ -50,24 +50,6 @@ spec:
 apiVersion: v1
 kind: Image
 metadata:
-  name: busybox
-spec:
-  ref: busybox
----
-apiVersion: v1
-kind: Pod
-metadata:
-  name: busybox
-  annotations:
-    kraud.cloud/mem: 1G
-spec:
-  containers:
-  - name:  busybox
-    image: busybox
----
-apiVersion: v1
-kind: Image
-metadata:
   name: hashicorp-http-echo
 spec:
   ref: hashicorp/http-echo
