@@ -12,12 +12,13 @@ metadata:
   name: echo
 spec:
   rules:
--  - host: google.com
+-  - host: echo.example.0x.pt
 -    http
 +  - http:
       paths:
       - pathType: Prefix
-        path: "/"
+-        path: "/"
++        path: "/echo"
         backend:
           service:
             name: echo
@@ -25,3 +26,5 @@ spec:
               number: 80
 
 ```
+
+which makes it reachable at https://96jpgtx8.1d.pt/echo
