@@ -1,3 +1,5 @@
+#  2022 07 16
+
 ## assigned ingress domain is now routable
 
 users can now use their designated ingress domain directly in Ingress objects in addition to any custom domain they have.
