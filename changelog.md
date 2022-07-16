@@ -1,6 +1,4 @@
-#  2022 07 16
-
-## assigned ingress domain is now routable
+## 16.07.2022 assigned ingress domain is now routable
 
 users can now use their designated ingress domain directly in Ingress objects in addition to any custom domain they have.
 This lets you experiment with kraud without bringing your own domain.
