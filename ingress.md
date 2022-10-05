@@ -1,7 +1,7 @@
 ## k8s
 
 ingress is fully managed on kraud. you simply deploy Ingress objects in k8s.
-Only host based rules are evaluated. defaultBackend is only evaluated on dedicated ingresses.
+Only host based rules are evaluated. defaultBackend is only evaluated on dedicated ingress instances.
 
 TLS Certificates will be requested for you from an ACME provider such as letsencrypt, for free.
 
