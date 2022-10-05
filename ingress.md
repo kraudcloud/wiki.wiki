@@ -62,7 +62,7 @@ spec:
       - echo.example.0x.pt
 ```
 
-as we're currently in an early stage, manual verification may be required. please contact [support@kraud.cloud](mailto:support@kraud.cloud)
+as we're currently in an early stage, manual verification may be required. please contact [support@kraud.cloud](mailto:support@kraud.cloud) if the api server rejects the field
 
 the public reachable ip addresses of your ingress are returned in "address".
 unless it's a dedicated ingress, you must not directly use the ip as A records. Instead use CNAME and ALIAS to direct your domain to the ingress.
