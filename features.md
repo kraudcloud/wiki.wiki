@@ -1,31 +1,26 @@
-### do services and inter-pod networking work
+- Q: do services and inter-pod networking work<br>
+  A: yes, networking is feature complete.
 
-yes, networking is feature complete. but expect bugs.
+- Q: can i use helm?<br>
+  A: yes, but most public charts are broken since RBAC isn't ready.
 
-### does helm work yet?
+- Q: can i use portainer?<br>
+  A: some features work. we'd love to get feedback from active users.
 
-sort of. with a very limited amount of charts since RBAC and app/v1 arent yet ready.
-this is actively worked on.
+- Q: can i use lens? <br>
+  A: yes
 
-### does portainer work yet?
+- Q: do sidecars work?<br>
+  A: well enough. we'll need user feedback before covering more use cases. 
 
-no. 
+- Q: does persistence work?<br>
+  A: yes, but only ReadWriteOnce is available so far
 
-### do sidecars work yet?
+- Q: does ingress work?<br>
+  A: yes, ingress is feature complete
 
-sort of. we're not sure what sidecars actually make sense and need user feedback first.
-
-### does persistence work?
-
-yes, but only ReadWriteOnce is available so far
-
-### does ingress work?
-
-yes, but the domains need to be approved manually by kraud staff
-
-### can i use any container image?
-
-no, currently only public images from dockerhub work
+- Q: can i use any container image?<br>
+  A: no, currently only public images from dockerhub work
 
 ### kubernetes / kubectl objects
 
@@ -37,8 +32,11 @@ no, currently only public images from dockerhub work
 | Ingress                |  available  | [wiki/ingress](https://github.com/kraudcloud/wiki/wiki/ingress)  |
 | Service                |  available  |   |
 | PersistentVolumeClaim  |  available  |   [wiki/volumes](https://github.com/kraudcloud/wiki/wiki/volumes) |
-| Volume                 |  planned    |   [wiki/volumes](https://github.com/kraudcloud/wiki/wiki/volumes) |
-| Deployment             |  planned    |    |
-| ReplicaSet             |  planned    |    | 
-| CronJob                |  planned    |    | 
+| Volume                 |  available  |   [wiki/volumes](https://github.com/kraudcloud/wiki/wiki/volumes) |
+| Deployment             |  available  |    |
+| Secrets                |  available  |    |
+| Namespaces             |  available  |    |
+| ConfigMap              |  available  |    |
+| ReplicaSet             |  evaluating |    | 
+| CronJob                |  evaluating |    | 
 
