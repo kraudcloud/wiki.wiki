@@ -13,6 +13,9 @@ kind: Ingress
 metadata:
   name: echo
 spec:
+  tls:
+   - hosts:
+      - echo.example.0x.pt
   rules:
   - host: echo.example.0x.pt
     http:
