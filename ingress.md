@@ -3,7 +3,7 @@
 ingress is fully managed on kraud. you simply deploy Ingress objects in k8s.
 Ingresses must use a host based rule, there is no default route.
 
-A TLS Certificate will be requested for you from an ACME provider such as letsencrypt, for free.
+TLS Certificates will be requested for you from an ACME provider such as letsencrypt, for free.
 
 
 ```yaml
@@ -34,7 +34,7 @@ spec:
 ## docker
 
 
-docker does not have ingresses or services, so we generate them from tags.
+docker does not have ingresses or services, so we generate them from tags on the ingress named "default" in the "default" namespace.
 the syntax is kr.ingress.{container-port}=https://{domain}/{path}
 
 ```sh
@@ -45,11 +45,27 @@ this equally works with compose/swarm services
 
 
 
-## adding a custom domain
+## adding a custom domain to an ingress
 
-as we're currently in an early stage, manual verification is required to use a custom domain with a kraud ingress. please contact [support@kraud.cloud](mailto:support@kraud.cloud)
+A domain must be bound to an ingress before it is routed and it can only be bound to one ingress.
+To bind a domain, put it into a tls field in ingress
 
-the ingress domain and its available CNAME domains are returned in the TLS field of the ingress object.
+```yaml
+---
+apiVersion: v1
+kind: Ingress
+metadata:
+  name: default
+spec:
+  tls:
+   - hosts:
+      - echo.example.0x.pt
+```
+
+as we're currently in an early stage, manual verification may be required. please contact [support@kraud.cloud](mailto:support@kraud.cloud)
+
+the public reachable ip addresses of your ingress are returned in "address".
+unless it's a dedicated ingress, you must not directly use the ip as A records. Instead use CNAME and ALIAS to direct your domain to the ingress.
 
 ```
 $ kubectl describe ingress default
