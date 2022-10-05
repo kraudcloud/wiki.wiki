@@ -42,7 +42,7 @@ this equally works with compose/swarm services
 
 
 
-## adding a domain
+## adding a custom domain
 
 as we're currently in an early stage, manual verification is required to use a custom domain with a kraud ingress. please contact [support@kraud.cloud](mailto:support@kraud.cloud)
 
