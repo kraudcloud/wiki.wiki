@@ -1,16 +1,9 @@
 images are stored directly in kraud object storage instead of being pulled on each pod start
 
-in order to start a pod with an image, you currently need to pull it explicitly.
-the default registry is hub.docker.com.
+by default, images are pulled from [dockerhub](https://hub.docker.com/).
 
+you can copy any image you built locally to the cloud using this command:
 
-```yaml
----
-apiVersion: v1
-kind: Image
-metadata:
-  name: busybox
-spec:
-  ref: busybox
-
+```sh
+docker save myimage | docker -c kraud.user load
 ```
