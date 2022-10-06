@@ -20,7 +20,7 @@
   A: yes, ingress is feature complete
 
 - Q: can i use any container image?<br>
-  A: no, currently only public images from dockerhub work
+  A: yes, copy images to the cloud using "docker save myimage | docker -c kraud.user load"
 
 ### kubernetes / kubectl objects
 
