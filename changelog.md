@@ -1,4 +1,4 @@
-## 07.10.2022 user wildcard domains are now available
+## 07.10.2022 wildcard domains are now available
 
 users can now bring custom wildcard domains and generate specific subdomains on the fly using any kraud ingress api.
 
