@@ -94,6 +94,25 @@ with an example domain "example.com"
 
 don't hesitate to contact support if you need help setting up your ingress
 
+## custom and default wildcard domains
 
+adding a wildcard domain such as  "*.example.com" allows routing in kraud ingress based on any subdomain of that wildcard.
+
+for example this default ingress has a default kraud 1d.pt as well as a custom example.com wildcard
+
+```
+$ kubectl describe ingress default
+TLS:
+  SNI routes *.da1g81c9.1d.pt , *.example.com
+[...]
+```
+
+a host rule may then pick any subdomain
+
+```yaml
+  rules:
+  - host: echo.example.com
+    http:
+```
 
 
