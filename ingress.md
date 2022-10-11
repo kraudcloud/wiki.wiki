@@ -50,10 +50,10 @@ to use a subdomain of your default assigned ingress domain, use sub.* , i.e.
 
 
 ```sh
-docker run -ti --label kr.ingress.80='https://sub.*' nginx
+docker run -ti --label kr.ingress.80='https://wiki.*' nginx
 ```
 
-will assign sub.asd123.1d.pt
+will assign wiki.asd123.1d.pt
 
 
 
