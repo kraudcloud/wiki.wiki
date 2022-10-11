@@ -43,6 +43,19 @@ docker run -ti --label kr.ingress.80='https://nginx.example.com' nginx
 
 this equally works with compose/swarm services
 
+## default ingress
+
+
+to use a subdomain of your default assigned ingress domain, use sub.* , i.e. 
+
+
+```sh
+docker run -ti --label kr.ingress.80='https://sub.*' nginx
+```
+
+will assign sub.asd123.1d.pt
+
+
 
 
 ## adding a custom domain to an ingress
