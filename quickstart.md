@@ -112,6 +112,7 @@ metadata:
 spec:
   rules:
   - http:
+      host: echo.example.0x.pt
       paths:
       - pathType: Prefix
         path: "/"
