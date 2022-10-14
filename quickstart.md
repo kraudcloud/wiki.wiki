@@ -6,7 +6,7 @@ An authentication package will be provided to you to access the control plane.
 
 Helm doesn't really work yet, so deployment will involve writing kubernetes objects manually, usually in yaml.
 
-for example this stack is life at https://echo.example.0x.pt/
+for example this stack is life at https://echo2.example.0x.pt/
 
 
 ```yaml
