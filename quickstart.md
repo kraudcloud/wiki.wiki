@@ -10,6 +10,7 @@ for example this stack is life at https://echo.example.0x.pt/
 
 
 ```yaml
+
 ---
 apiVersion: v1
 kind: Image
@@ -41,9 +42,9 @@ spec:
     image: ubuntu
     volumeMounts:
     - mountPath: /data/
-      name: demo-rbd-vol
+      name: demo-rbd
   volumes:
-  - name: demo-rbd-vol
+  - name: demo-rbd
     persistentVolumeClaim:
       claimName: demo-rbd
 ---
@@ -110,9 +111,12 @@ kind: Ingress
 metadata:
   name: echo
 spec:
+  tls:
+    - hosts:
+      - echo2.example.0x.pt
   rules:
-  - http:
-      host: echo.example.0x.pt
+  - host: echo2.example.0x.pt
+    http:
       paths:
       - pathType: Prefix
         path: "/"
